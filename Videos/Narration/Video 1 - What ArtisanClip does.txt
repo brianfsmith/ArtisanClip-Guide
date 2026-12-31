@@ -1,0 +1,11 @@
+ArtisanClip can do quite a lot. It keeps a history of everything you copy, and shows a preview so you can check before you paste. It numbers the top items so you can paste them with one key, pins your favourites near the top, keeps special things in folders of your own, and has shortcuts that paste anywhere. We'll start with the basics, and the later videos show the rest.
+
+When you copy something on your computer, Windows normally remembers only the last thing you copied. Copy something new, and the one before it is gone.
+
+ArtisanClip changes that. Here I'm copying two different lines, one after the other.
+
+ArtisanClip remembered both of them. Everything you copy goes into this list, with the newest at the top.
+
+Further down are things I copied earlier, even days ago. It remembers pictures too.
+
+So you can paste anything you've copied before, not just the last thing. It's free, and everything stays on your own computer. The next videos show you how to use it.

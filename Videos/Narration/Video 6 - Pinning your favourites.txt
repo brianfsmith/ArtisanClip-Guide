@@ -1,0 +1,11 @@
+These two have a little pin. Pinned clips always stay at the top, so they always have the same number. My address is always 1, and my phone number is always 2.
+
+So whenever I need my address, it's the Windows key, the key above Tab, and 1.
+
+To pin something, right-click it and choose Pin to top.
+
+It moves up with the others and gets the next number, 3. It stays number 3, however much else you copy.
+
+To unpin it, right-click and choose Unpin. You can pin up to nine favourites.
+
+One more thing: pasting a pin doesn't get in the way of your normal copy and paste. Ctrl+V still pastes whatever you copied last.

@@ -1,0 +1,17 @@
+To open ArtisanClip, hold down the Windows key, the one with the Windows logo, and tap the key just above Tab, to the left of the number 1. It has a little backwards apostrophe on it.
+
+If you clicked Yes when you installed it, the Windows key and V opens it too. Use whichever you find easier.
+
+At the top is a search box, for finding things you copied a while ago.
+
+On the left are folders. History is where everything you copy goes, by itself. You can make other folders for things you want to keep.
+
+In the middle is the list of what you've copied. The newest is at the top.
+
+Click one, and the box at the bottom shows all of it, so you can check before you paste.
+
+And this question-mark button opens the instruction guide, any time you need it.
+
+To close ArtisanClip, press Esc, or just click somewhere else. It keeps running in the background, ready for next time.
+
+You can also open it by clicking the yellow A by the clock.

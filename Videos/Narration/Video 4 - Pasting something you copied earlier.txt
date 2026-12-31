@@ -1,0 +1,13 @@
+First, click where you want the words to go. Here, I'm writing a note.
+
+Now open ArtisanClip.
+
+Click the one you want. The box at the bottom shows all of it.
+
+Press Enter, and ArtisanClip puts it right where you clicked.
+
+You can also double-click the one you want. That works just the same.
+
+Or use the up and down arrow keys to move through the list, and press Enter.
+
+That's all there is to it: click where it goes, open ArtisanClip, pick one, and press Enter.

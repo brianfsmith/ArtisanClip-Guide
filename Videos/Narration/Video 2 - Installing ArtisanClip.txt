@@ -1,0 +1,15 @@
+I've sent you an email with a link to ArtisanClip. Click the link.
+
+Your web browser opens. If it asks you to sign in, use the same Microsoft account email you use for Windows. That's the email I invited.
+
+Click the button to open the Microsoft Store.
+
+Now click Get. It takes a minute or so to install.
+
+Click Open. ArtisanClip asks just one question. I recommend clicking Yes. Then you can open ArtisanClip with the Windows key and the letter V, which is easy to remember.
+
+That's it. ArtisanClip is running, and it starts by itself every time you turn on your computer, so you never need to open it yourself.
+
+While it's running, its yellow A sits down here by the clock. Sometimes it's tucked under this little arrow.
+
+If you ever close it by mistake, click Start, type ArtisanClip, and click the yellow A to start it again.
